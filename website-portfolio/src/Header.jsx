@@ -29,11 +29,11 @@ function Header() {
           Portfolio</h1>
 
         <nav className="md:flex gap-12 text-1xl text-[black]">
-          <a href="#about" className="hover:text-black-500 transition">
+          <a href="#about" className="hover:opacity-50 transition">
             About</a>
-            <a href="#skills" className="hover:text-black-500 transition">
+            <a href="#skills" className="hover:opacity-50 transition">
             Skills</a>
-          <a href="#projects" className="hover:text-black-500 transition">
+          <a href="#projects" className="hover:opacity-50 transition">
             Projects</a>
 
         </nav>
@@ -48,7 +48,7 @@ function Header() {
         <h3 className="text-2xl text-[#2c3d55] mb-4">
           Cloud Computing Student & Problem Solver</h3>
 
-        <p className="text-1xl leading-relaxed text-[#2c3d55] mb-13">
+        <p className="text-1xl leading-relaxed text-[#2c3d55] mb-10">
           "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."</p>
 
         <div className="flex justify-center gap-4 mb-10 flex-wrap">
@@ -56,7 +56,7 @@ function Header() {
            VIEW MY WORK
          </a>
 
-          <a href="https://www.linkedin.com/in/alessandra-mangune-657799330/" target="_blank" rel="noreferrer" className="text-white border border-gray-300 px-4 py-1.5 rounded-md text-l hover:bg-[#2c3d55] hover:cursor-pointer transition">
+          <a href="https://www.linkedin.com/in/alessandra-mangune-657799330/" target="_blank" rel="noreferrer" className="text-[#2c3d55] border border-gray-300 px-4 py-1.5 rounded-md text-l hover:border-[white] hover:cursor-pointer transition">
             GET IN TOUCH
           </a>
         </div>
